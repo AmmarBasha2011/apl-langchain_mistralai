@@ -1,20 +1,20 @@
 {
-  "name": "langchain_mistralai",
-  "package": "langchain-mistralai",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_mistralai — مكتبة langchain_mistralai للغة APL للغة APL",
-  "description": "مكتبة langchain_mistralai للغة APL. كلمات عربية للغة APL تلف حزمة langchain_mistralai.",
-  "entry": "langchain_mistralai_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-mistralai"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_mistralai"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_mistralai"
+ "name": "langchain_mistralai",
+ "package": "langchain-mistralai",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_mistralai للغة APL",
+ "description": "مكتبة langchain_mistralai للغة APL. كلمات عربية للغة APL تلف حزمة langchain_mistralai.",
+ "entry": "langchain_mistralai_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-mistralai"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_mistralai"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_mistralai"
 }
